@@ -4,13 +4,13 @@
       "kobaken <kentafly88@gmail.com>"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.1.25, CPAN::Meta::Converter version 2.150010",
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
       "perl_5"
    ],
    "meta-spec" : {
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
-      "version" : 2
+      "version" : "2"
    },
    "name" : "Result-Simple",
    "no_index" : {
@@ -66,7 +66,7 @@
          "web" : "https://github.com/kfly8/Result-Simple"
       }
    },
-   "version" : "v0.70.0",
+   "version" : "v0.71.0",
    "x_serialization_backend" : "JSON::PP version 4.16",
    "x_static_install" : 1
 }

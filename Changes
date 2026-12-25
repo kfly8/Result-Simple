@@ -1,6 +1,8 @@
 Revision history for Perl extension Result-Simple
 
 {{$NEXT}}
+
+v0.71.0 2026-12-25T04:51:54Z
     - Versions are now like v1.2.3, and released by GitHub Actions with an attestation of where they come from
     - Require Perl 5.24 or later
     - Fix the examples of flatten, pipeline and result_for in the documentation
