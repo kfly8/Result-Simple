@@ -2,7 +2,7 @@ package Result::Simple;
 use strict;
 use warnings;
 
-our $VERSION = "0.07";
+our $VERSION = "v0.70.0";
 
 use Exporter::Shiny qw(
     ok
