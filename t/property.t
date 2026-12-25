@@ -83,8 +83,14 @@ property 'match calls the function of the branch' => [$result], sub {
     my ($result) = @_;
     my ($value, $error) = @$result;
 
-    my $handler = match(sub { [ success => @_ ] }, sub { [ failure => @_ ] });
-    is $handler->(@$result), $error ? [ failure => $error ] : [ success => $value ];
+    my @calls;
+    my $handler = match(
+        sub { push @calls, [ success => @_ ]; 'returned by success' },
+        sub { push @calls, [ failure => @_ ]; 'returned by failure' },
+    );
+
+    is $handler->(@$result), $error ? 'returned by failure' : 'returned by success';
+    is \@calls, [ $error ? [ failure => $error ] : [ success => $value ] ];
 };
 
 sub checked { @{$_[0]} }
