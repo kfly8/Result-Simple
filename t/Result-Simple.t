@@ -126,7 +126,8 @@ subtest 'Test `result_for` function' => sub {
 
         my $error = dies { declare(no_such_function => Int, undef) };
         my $line  = __LINE__ - 1;
-        like $error, qr!function `no_such_function` not found in package `main` at \S+ line $line$!m;
+        my $file  = __FILE__;
+        like $error, qr!function `no_such_function` not found in package `main` at \Q$file\E line $line$!m;
     };
 
     subtest 'E should not allow falsy values' => sub {
