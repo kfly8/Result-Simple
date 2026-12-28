@@ -32,10 +32,10 @@ use constant FALSY_VALUES => [0, '0', '', undef];
 
 # When the function is successful, it should return this.
 sub ok {
-    if (CHECK_ENABLED) {
-        croak "`ok` must be called in list context" unless wantarray;
-        croak "`ok` does not allow multiple arguments" if @_ > 1;
-        croak "`ok` does not allow no arguments" if @_ == 0;
+    if (CHECK_ENABLED) { 
+        croak "`ok` must be called in list context" unless wantarray; 
+        croak "`ok` does not allow multiple arguments" if @_ > 1; 
+        croak "`ok` does not allow no arguments" if @_ == 0; 
     }
     ($_[0], undef)
 }
