@@ -11,7 +11,7 @@ use ExtUtils::MakeMaker 6.64;
 my %WriteMakefileArgs = (
     NAME     => 'Result::Simple',
     DISTNAME => 'Result-Simple',
-    VERSION  => 'v0.71.1',
+    VERSION  => 'v0.71.2',
     EXE_FILES => [glob('script/*'), glob('bin/*')],
     CONFIGURE_REQUIRES => {
   "ExtUtils::MakeMaker" => "6.64"
