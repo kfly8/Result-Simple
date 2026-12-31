@@ -2,6 +2,8 @@ Revision history for Perl extension Result-Simple
 
 {{$NEXT}}
 
+v0.71.2 2026-12-31T01:21:25Z
+
     - Build with ExtUtils::MakeMaker instead of Module::Build::Tiny
 
 v0.71.1 2026-12-28T02:38:14Z
